@@ -10,7 +10,7 @@ const Footer = () => {
           alt="ShapeUp Logo"
         />
         <p className="text-2xl text-nowrap ">
-          Copyright 2024 FitPal.com - All Rights Reserved.
+          Copyright 2025 FitPal.com - All Rights Reserved.
         </p>
       </div>
     </footer>

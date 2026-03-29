@@ -8,30 +8,30 @@ const AboutUs = () => {
     {
       name: "Vaibhav Verma",
       role: "Founder",
-      image: "https://via.placeholder.com/300",
-      linkedin: "#",
-      twitter: "#",
-    },
-    {
-      name: "Charu Jagguka",
-      role: "Head of Fitness",
-      image: "C:\Users\Vaibhav\fitness-tracker-\frontend\src\pages\charu.jpg",
-      linkedin: "#",
-      twitter: "#",
-    },
-    {
-      name: "Ritisha Jadhao",
-      role: "Nutrition Specialist",
-      image: "https://via.placeholder.com/300",
+      image: "vaibhav4.jpeg",
       linkedin: "https://www.linkedin.com/in/vaibhav-verma-905a1b270/",
-      twitter: "#",
+      twitter: "https://x.com/vaaiiibbhav",
     },
     {
-      name: "Anshuman Nayak",
+      name: "Alter Ego1",
+      role: "Head of Fitness",
+      image: "vaibhav3.jpeg",
+      linkedin: "https://www.linkedin.com/in/vaibhav-verma-905a1b270/",
+      twitter: "https://x.com/vaaiiibbhav",
+    },
+    {
+      name: "Alter Ego2",
+      role: "Nutrition Specialist",
+      image: "vaibhav1.jpeg",
+      linkedin: "https://www.linkedin.com/in/vaibhav-verma-905a1b270/",
+      twitter: "https://x.com/vaaiiibbhav",
+    },
+    {
+      name: "Alter Ego3",
       role: "Fitness Trainer",
-      image: "anshuman.jpg",
-      linkedin: "#",
-      twitter: "#",
+      image: "vaibhav2.jpeg",
+      linkedin: "https://www.linkedin.com/in/vaibhav-verma-905a1b270/",
+      twitter: "https://x.com/vaaiiibbhav",
     },
   ];
 
@@ -72,23 +72,24 @@ const AboutUs = () => {
           variants={itemVariants}
         >
           <h2 className="text-2xl md:text-3xl font-semibold mb-6 text-blue-600">
-            Our Story
+            My Story
           </h2>
           <div className="flex items-start">
             <FaQuoteLeft className="text-3xl md:text-4xl text-orange-500 mr-4 mt-2" />
             <p className="text-lg md:text-xl leading-relaxed text-gray-700">
-              FitPal was founded in 2024 with a simple mission: to help
-              people achieve their fitness goals and lead healthier lives. We
+              FitPal was founded in 2025 with a simple mission: to help
+              people achieve their fitness goals and lead healthier lives. I
               believe that everyone deserves access to high-quality fitness
               resources and support, regardless of their current fitness level
               or background.
             </p>
+            
           </div>
         </motion.div>
 
         <motion.div className="mb-20" variants={itemVariants}>
           <h2 className="text-2xl md:text-3xl font-semibold mb-10 text-center text-blue-600">
-            Our Team
+            Meet the Creator
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8 md:gap-12">
             {teamMembers.map((member, index) => (

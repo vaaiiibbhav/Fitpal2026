@@ -64,7 +64,7 @@ const ContactUs = () => {
           className="text-4xl md:text-5xl font-bold text-center mb-12 text-blue-700"
           variants={cardVariants}
         >
-          Contact Us
+          Contact Me
         </motion.h1>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
@@ -135,7 +135,7 @@ const ContactUs = () => {
                 transition={{ type: "spring", stiffness: 300 }}
               >
                 <FaEnvelope className="text-orange-500 mr-4" size={24} />
-                <span>ftracker60@gmail.com</span>
+                <span>vaaiiibhav@gmail.com</span>
               </motion.div>
               <motion.div 
                 className="flex items-center"
@@ -143,7 +143,7 @@ const ContactUs = () => {
                 transition={{ type: "spring", stiffness: 300 }}
               >
                 <FaPhone className="text-orange-500 mr-4" size={24} />
-                <span>+91 8806353010</span>
+                <span>+91 8595709917</span>
               </motion.div>
               <motion.div 
                 className="flex items-center"
@@ -151,7 +151,7 @@ const ContactUs = () => {
                 transition={{ type: "spring", stiffness: 300 }}
               >
                 <FaMapMarkerAlt className="text-orange-500 mr-4" size={24} />
-                <span>123 Fitness Street, Healthy City, 12345</span>
+                <span>123 Fitness Street, Greater Noida West, 201310</span>
               </motion.div>
             </div>
 
@@ -170,13 +170,13 @@ const ContactUs = () => {
                 <motion.a href="#" whileHover={{ scale: 1.2 }} className="text-blue-600">
                   <FaFacebookF size={24} />
                 </motion.a>
-                <motion.a href="#" whileHover={{ scale: 1.2 }} className="text-blue-400">
+                <motion.a href="https://x.com/vaaiiibbhav" whileHover={{ scale: 1.2 }} className="text-blue-400">
                   <FaTwitter size={24} />
                 </motion.a>
-                <motion.a href="#" whileHover={{ scale: 1.2 }} className="text-pink-600">
+                <motion.a href="https://www.instagram.com/vaaiiibbhav/" whileHover={{ scale: 1.2 }} className="text-pink-600">
                   <FaInstagram size={24} />
                 </motion.a>
-                <motion.a href="#" whileHover={{ scale: 1.2 }} className="text-blue-800">
+                <motion.a href="https://www.linkedin.com/in/vaibhav-verma-905a1b270/" whileHover={{ scale: 1.2 }} className="text-blue-800">
                   <FaLinkedinIn size={24} />
                 </motion.a>
               </div>
